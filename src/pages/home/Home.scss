@@ -1,0 +1,22 @@
+@use "../../styles/variables" as *;
+
+.home {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+
+    .info {
+        h1 {
+            font-size: 32px;
+            font-weight: 600;
+            color: $main-color;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 14px;
+            color: $soft-color;
+        }
+    }
+}
